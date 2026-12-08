@@ -11,7 +11,7 @@
 ### ⚡ Professional Summary
 **Frontend-Focused Full-Stack Developer** and a CSE student at **AIUB**. I build modern, responsive, and accessible web applications using React, Next.js, and TypeScript, with hands-on experience developing full-stack applications using the MERN stack. I value persistence and clean architecture.
 
-- 🔭 **Current Focus:** Building scalable Digital Asset Management Platforms& Emergency Service Directories.
+- 🔭 **Current Focus:** A professional caregiving service listing, dynamic service details, and real-time booking management. (ongoing...)
 - 🌱 **Learning Path:** TypeScript, Node.js deep-dive and AI-assisted development workflows.
 - 🎯 **Vision:** To become a High-Impact Developer and lead my own tech firm.
 
