@@ -62,5 +62,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mostakim8&theme=radical&no-frame=false&margin-w=4" alt="mostakim8 GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=mostakim8&theme=radical&no-frame=false&margin-w=4" alt="mostakim8 GitHub Trophies" />
 </p>
